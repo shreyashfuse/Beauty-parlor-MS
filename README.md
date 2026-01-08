@@ -1,2 +1,2 @@
 # Beauty-parlor-MS
-3rd year data base related project 
+## This is my 3rd year Database project inn my college
